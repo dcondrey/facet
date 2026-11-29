@@ -126,7 +126,7 @@ function fillGaps(placements: Placement[], cols: number, rowCount: number): void
 		const g = ownerGrid();
 		let changed = false;
 		for (let r = 0; r < rowCount && !changed; r++) {
-			for (let c = 0; c < cols && !changed; c++) {
+			for (let c = 0; c < cols; c++) {
 				if (g[r]?.[c] !== -1) continue;
 				const above = r > 0 ? (g[r - 1]?.[c] ?? -1) : -1;
 				if (above !== -1) {

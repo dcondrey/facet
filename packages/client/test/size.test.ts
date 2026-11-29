@@ -11,8 +11,9 @@ import { describe, expect, it } from 'vitest';
 // `$exposure` must go over fetch rather than sendBeacon to learn whether the SERVER accepted it,
 // because committing the dedupe marker on a queued-but-dropped beacon silently under-counts one
 // experiment arm forever. Measured cost at the time of the raise: 2382 B.
+// Raised to 2.5 KiB when the tracker began serving /script.js (a1071ec); it measured 2489 B on CI.
 // Trim toward 2 KiB again if it approaches this ceiling.
-const BUDGET_BYTES = 2432;
+const BUDGET_BYTES = 2560;
 const scriptPath = fileURLToPath(new URL('../dist/script.js', import.meta.url));
 const built = existsSync(scriptPath);
 
