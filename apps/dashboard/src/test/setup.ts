@@ -52,6 +52,7 @@ if (!window.matchMedia) {
 
 if (!('ResizeObserver' in globalThis)) {
 	globalThis.ResizeObserver = class {
+		constructor(readonly callback?: ResizeObserverCallback) {}
 		observe(): void {}
 		unobserve(): void {}
 		disconnect(): void {}

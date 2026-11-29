@@ -9,6 +9,10 @@ Privacy-first, cookieless web analytics and experimentation on Cloudflare Worker
 [![CI](https://img.shields.io/github/actions/workflow/status/writerslogic/facet/ci.yml?branch=main&label=CI)](https://github.com/writerslogic/facet/actions/workflows/ci.yml) [![CodeQL](https://github.com/writerslogic/facet/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/writerslogic/facet/actions/workflows/codeql.yml) [![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/writerslogic/facet)](https://securityscorecards.dev/viewer/?uri=github.com/writerslogic/facet) [![Release](https://img.shields.io/github/v/release/writerslogic/facet)](https://github.com/writerslogic/facet/releases) [![License](https://img.shields.io/badge/license-AGPL--3.0%20+%20commercial-blue)](https://github.com/writerslogic/facet/blob/main/LICENSING.md)
 
 <p align="center">
+  <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/writerslogic/facet"><img alt="Deploy to Cloudflare" src="https://deploy.workers.cloudflare.com/button"></a>
+</p>
+
+<p align="center">
   <a href="https://writerslogic.github.io/facet/"><img alt="Facet dashboard — live demo" src="./assets/facet-preview.gif" width="820"></a>
 </p>
 
